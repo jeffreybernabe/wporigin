@@ -85,9 +85,15 @@ do_action( 'siteorigin_corp_body_top' );
 
 					<?php if ( siteorigin_setting( 'navigation_menu_search' ) && ! $mega_menu_active ) : ?>
 						<!-- Search button logo  -->
-						<button href="#pg-9893-6" class="helpbutton">
-						How can we help?
+						<a class="maxbutton" href="#rowform"<span class='mb-text'>GET LEGAL HELP NOW</span></a>
+						<!-- <button class="helpbutton" href-"#ContactForm">How can we help?</button>-->
+						<!-- <a class="helpbutton" href-"#ContactForm">How can we help?</a>-->
+						<div id="mobilenav">
+							<span id="thetext2"><?php the_field('initial_consultation_fee'); ?></span>
+						<button href="" class="__btn-mobile">	
+							<span id="thenumber2"><a href="tel:<?php the_field('phone_number_mobile'); ?>"><?php the_field('phone_number_mobile'); ?></a> </span>
 						</button>
+						</div>
 						<!-- Search button logo End  -->
 					<?php endif; ?>
 					
